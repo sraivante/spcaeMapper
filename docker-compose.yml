@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: spacemapper-db
+    environment:
+      POSTGRES_USER: root1
+      POSTGRES_PASSWORD: dzee2015$
+      POSTGRES_DB: spacemapper
+    ports:
+      - "5555:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
